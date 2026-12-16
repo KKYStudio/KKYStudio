@@ -1,4 +1,4 @@
-![KKY Studio · Made by KKY](assets/cat-banner.svg)
+![KKY Studio · 番茄帽 · Indie games and Mac tools](assets/tomato-banner.png)
 
 ## 你好，我是 KKY 👋  ·  Hi, I’m KKY
 
