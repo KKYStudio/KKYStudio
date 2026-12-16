@@ -1,4 +1,4 @@
-![KKY Studio · 番茄帽 · Indie games and Mac tools](assets/stitched-banner.png)
+[![KKY Studio · 番茄帽 · Indie games and Mac tools](assets/stitched-banner.png)](https://kkystudio.github.io/)
 
 ## 你好，我是 KKY 👋  ·  Hi, I’m KKY
 
@@ -24,4 +24,4 @@ Take a quiet break in a Chinese countryside game that runs in your browser.
 
 ---
 
-[全部项目 · All projects](https://github.com/KKYStudio?tab=repositories)
+[工作室官网 · Studio website](https://kkystudio.github.io/) · [全部项目 · All projects](https://github.com/KKYStudio?tab=repositories)
